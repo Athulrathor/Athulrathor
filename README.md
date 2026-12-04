@@ -1,62 +1,57 @@
 # 👋 Hey, I'm Athul Rathor
 
-![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=180&section=header&text=ATHUL%20RATHOR&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineer&descAlignY=60&descSize=16)
+![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=180&section=header&text=ATHUL%20RATHOR&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descAlignY=60&descSize=18)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;React.js+%7C+Next.js+%7C+Node.js;Building+Real-World+Web+Applications;Backend+%26+API+Development;Real-Time+Application+Development" alt="Typing animation" />
-</p>
+![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;React.js+%7C+Next.js+%7C+Node.js;Building+Real-World+Applications;Backend+%26+API+Development;Real-Time+Application+Development)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Athulrathor&label=Profile%20Views&color=8B5CF6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Athulrathor?label=Followers&style=flat&color=6366F1" alt="GitHub followers" />
-</p>
+![Profile Views](https://komarev.com/ghpvc/?username=Athulrathor&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge)
+![GitHub Followers](https://img.shields.io/github/followers/Athulrathor?label=FOLLOWERS&style=for-the-badge&color=6366F1)
 
-**Entry-Level Software Developer | B.Tech AI & ML (2026)**
+**Entry-Level Software Developer | B.Tech AI & ML Graduate (2026)**
 
 📍 Pune, Maharashtra, India  
 💼 Open to Full-Time and Remote Opportunities
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/athulrathor/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:atulrathore22@outlook.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Athulrathor)
+[![LINKEDIN](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/athulrathor/)
+
+[![OUTLOOK](https://img.shields.io/badge/CONTACT_VIA_OUTLOOK-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:atulrathore22@outlook.com)
+
+[![GITHUB](https://img.shields.io/badge/EXPLORE_MY_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Athulrathor)
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a B.Tech graduate in Artificial Intelligence & Machine Learning (2026) with practical experience in full-stack web development.
+I'm a B.Tech graduate in Artificial Intelligence and Machine Learning with practical experience in full-stack web development.
 
-- 🎓 B.Tech in Artificial Intelligence & Machine Learning.
-- 💼 Former MERN Stack Developer Intern at Elevance Skill Development Pvt. Ltd.
-- 💻 Hands-on experience with MERN and PERN stack development.
-- 🔌 Experience developing REST APIs and integrating frontend with backend services.
+- 🎓 Graduated in Artificial Intelligence and Machine Learning in 2026.
+- 💼 Completed a MERN Stack Developer internship at Elevance Skill Development Pvt. Ltd.
+- 💻 Experience building applications using React, Next.js, Node.js and Express.js.
+- 🔌 Experience developing REST APIs and integrating frontend and backend services.
 - ⚡ Worked with Socket.IO and Yjs for real-time applications.
-- 🗄️ Experience with MongoDB, PostgreSQL, Prisma and Redis.
+- 🗄️ Worked with MongoDB, PostgreSQL, Prisma and Redis.
 - 🚀 Familiar with Docker, testing, debugging and deployment.
-
-**Interests:** Frontend Development · Backend Development · Full Stack Development · Software Engineering
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Frontend**
+**Frontend Development**
 
 ![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux)
 
-**Backend**
+**Backend Development**
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs)
 
-![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io)
 
-**Database & Storage**
+**Database and Storage**
 
 ![Database](https://skillicons.dev/icons?i=mongodb,postgres,redis)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma)
 
-**Tools & Testing**
+**Tools and Testing**
 
 ![Tools](https://skillicons.dev/icons?i=git,github,postman,docker,jest,vercel)
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render)
@@ -69,10 +64,9 @@ I'm a B.Tech graduate in Artificial Intelligence & Machine Learning (2026) with 
 
 **Real-Time Collaborative Document Editor**
 
-A full-stack collaborative workspace application that allows users to manage documents and collaborate through real-time editing.
+A full-stack collaborative workspace that allows users to manage documents and collaborate through real-time editing.
 
 **Key Features**
-
 - Real-time collaborative editing using Yjs.
 - Document synchronization between connected users.
 - Workspace and document management.
@@ -81,10 +75,13 @@ A full-stack collaborative workspace application that allows users to manage doc
 - PostgreSQL integration using Prisma ORM.
 - Redis integration.
 
-**Tech Stack:** `Next.js` `TypeScript` `NestJS` `PostgreSQL` `Prisma` `Redis` `Yjs` `WebSockets`
+**Tech Stack**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github)](https://github.com/Athulrathor/Synapse---real-time-document-editor-collaborative)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-6366F1?style=flat)](https://synapse-real-time-document-editor-c.vercel.app)
+`Next.js` `TypeScript` `NestJS` `PostgreSQL` `Prisma` `Redis` `Yjs` `WebSockets`
+
+[![SOURCE CODE](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Athulrathor/Synapse---real-time-document-editor-collaborative)
+
+[![LIVE DEMO](https://img.shields.io/badge/VIEW_LIVE_DEMO-6366F1?style=for-the-badge&logo=vercel)](https://synapse-real-time-document-editor-c.vercel.app)
 
 ---
 
@@ -95,7 +92,6 @@ A full-stack collaborative workspace application that allows users to manage doc
 A real-time messaging application that enables users to communicate through instant messaging and real-time updates.
 
 **Key Features**
-
 - User authentication.
 - Real-time one-to-one messaging using Socket.IO.
 - Online/offline user presence.
@@ -103,10 +99,13 @@ A real-time messaging application that enables users to communicate through inst
 - Message read receipts.
 - End-to-end encrypted messaging.
 
-**Tech Stack:** `React.js` `JavaScript` `Node.js` `Express.js` `MongoDB` `Socket.IO`
+**Tech Stack**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github)](https://github.com/Athulrathor/RealTime_chatApp)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-6366F1?style=flat)](https://chatapp1-chi.vercel.app)
+`React.js` `JavaScript` `Node.js` `Express.js` `MongoDB` `Socket.IO`
+
+[![SOURCE CODE](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Athulrathor/RealTime_chatApp)
+
+[![LIVE DEMO](https://img.shields.io/badge/VIEW_LIVE_DEMO-6366F1?style=for-the-badge&logo=vercel)](https://chatapp1-chi.vercel.app)
 
 ---
 
@@ -114,10 +113,9 @@ A real-time messaging application that enables users to communicate through inst
 
 **Full-Stack Twitter Clone**
 
-A full-stack social media application that allows users to connect, share content and interact with other users.
+A full-stack social media application where users can connect, share content and interact with other users.
 
 **Key Features**
-
 - JWT authentication and email OTP verification.
 - User profiles and follow/unfollow functionality.
 - Post creation and personalized feeds.
@@ -126,41 +124,40 @@ A full-stack social media application that allows users to connect, share conten
 - Real-time chat and notifications.
 - Search functionality and admin features.
 
-**Tech Stack:** `Next.js` `React.js` `TypeScript` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Socket.IO` `Cloudinary` `Multer` `Tailwind CSS`
+**Tech Stack**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github)](https://github.com/Athulrathor/Twitter-Clone)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-6366F1?style=flat)](https://twitter-clone-five-mu-80.vercel.app)
+`Next.js` `React.js` `TypeScript` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Socket.IO` `Cloudinary` `Multer` `Tailwind CSS`
+
+[![SOURCE CODE](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Athulrathor/Twitter-Clone)
+
+[![LIVE DEMO](https://img.shields.io/badge/VIEW_LIVE_DEMO-6366F1?style=for-the-badge&logo=vercel)](https://twitter-clone-five-mu-80.vercel.app)
 
 ---
 
-### 04. Accredian
+### 04. Accredian Website Redesign
 
-**Website Redesign**
-
-Redesigned and developed the Accredian website frontend with a focus on a clean, professional and responsive user interface.
+A redesigned frontend experience focused on responsive layouts, reusable components and a clean user interface.
 
 **Key Features**
-
 - Redesigned website layouts and UI components.
 - Responsive frontend interfaces.
 - Reusable components.
-- Modern styling and consistent UI patterns.
+- Consistent styling and UI patterns.
 - TypeScript for type-safe development.
 
-**Tech Stack:** `Next.js` `React.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `Radix UI`
+**Tech Stack**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github)](https://github.com/Athulrathor/accredian_client)
+`Next.js` `React.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `Radix UI`
+
+[![SOURCE CODE](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Athulrathor/accredian_client)
 
 ---
 
 ### 05. Video Sharing Backend API
 
-**REST API for a Video Sharing Platform**
-
 A backend REST API implementing video management, playlists and user interactions.
 
 **Key Features**
-
 - Video publishing and management.
 - Playlist management.
 - Comments and likes.
@@ -169,9 +166,11 @@ A backend REST API implementing video management, playlists and user interaction
 - JWT authentication and authorization.
 - Media uploads using Cloudinary and Multer.
 
-**Tech Stack:** `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Cloudinary` `Multer` `REST APIs`
+**Tech Stack**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github)](https://github.com/Athulrathor/videoAPP)
+`Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Cloudinary` `Multer` `REST APIs`
+
+[![SOURCE CODE](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Athulrathor/videoAPP)
 
 ---
 
@@ -214,16 +213,15 @@ Graduated: June 2026
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Athulrathor&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Athulrathor&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Athulrathor&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Athulrathor&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🎯 Career Goals
 
-I'm actively looking for entry-level opportunities where I can:
+I'm looking for entry-level opportunities where I can:
 
 - Build reliable and maintainable software.
 - Work on real-world frontend and backend applications.
@@ -239,12 +237,14 @@ I'm actively looking for entry-level opportunities where I can:
 
 ## 🤝 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/athulrathor/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:atulrathore22@outlook.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Athulrathor)
+I'm always open to connecting with developers, recruiters and teams working on interesting software projects.
 
-<p align="center">
-  <strong>Building. Learning. Improving. One commit at a time.</strong>
-</p>
+[![CONNECT ON LINKEDIN](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/athulrathor/)
+
+[![SEND AN EMAIL](https://img.shields.io/badge/SEND_AN_EMAIL-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:atulrathore22@outlook.com)
+
+[![VISIT GITHUB](https://img.shields.io/badge/VISIT_MY_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Athulrathor)
+
+**Building. Learning. Improving. One commit at a time.**
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=100&section=footer)
