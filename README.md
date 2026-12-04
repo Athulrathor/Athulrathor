@@ -1,116 +1,96 @@
 # 👋 Hey, I'm Athul Rathor
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=180&section=header&text=ATHUL%20RATHOR&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineer&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:6366F1,50:8B5CF6,100:06B6D4\&height=180\&section=header\&text=ATHUL%20RATHOR\&fontSize=42\&fontColor=ffffff\&fontAlignY=38\&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineer\&descAlignY=60\&descSize=16)" width="100%" alt="Athul Rathor header" />
-\</p>
+![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=180&section=header&text=ATHUL%20RATHOR&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineer&descAlignY=60&descSize=16)
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;React.js+%7C+Next.js+%7C+Node.js;Building+Real-World+Web+Applications;Backend+%26+API+Development;Real-Time+Application+Development](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&pause=1200\&color=8B5CF6\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;React.js+%7C+Next.js+%7C+Node.js;Building+Real-World+Web+Applications;Backend+%26+API+Development;Real-Time+Application+Development)" alt="Typing animation" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;React.js+%7C+Next.js+%7C+Node.js;Building+Real-World+Web+Applications;Backend+%26+API+Development;Real-Time+Application+Development" alt="Typing animation" />
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Athulrathor&label=Profile%20Views&color=8B5CF6&style=flat](https://komarev.com/ghpvc/?username=Athulrathor\&label=Profile%20Views\&color=8B5CF6\&style=flat)" alt="Profile views" />   \<img src="[https://img.shields.io/github/followers/Athulrathor?label=Followers&style=flat&color=6366F1](https://img.shields.io/github/followers/Athulrathor?label=Followers\&style=flat\&color=6366F1)" alt="Followers" /> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Athulrathor&label=Profile%20Views&color=8B5CF6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Athulrathor?label=Followers&style=flat&color=6366F1" alt="GitHub followers" />
+</p>
 
-\<p align="center">   \<strong>Entry-Level Software Developer | B.Tech AIML (2026)\</strong>   \<br/>   📍 Pune, Maharashtra, India | Open to Full-Time & Remote Opportunities \</p>
+**Entry-Level Software Developer | B.Tech AI & ML (2026)**
 
-\<p align="center">   \<a href="[https://linkedin.com/in/athulrathor/](https://linkedin.com/in/athulrathor/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:atulrealme2\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://github.com/Athulrathor](https://github.com/Athulrathor)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
+📍 Pune, Maharashtra, India  
+💼 Open to Full-Time and Remote Opportunities
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/athulrathor/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:atulrealme2@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Athulrathor)
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **B.Tech graduate in Artificial Intelligence & Machine Learning (2026)** with practical experience in full-stack web development.
+I'm a B.Tech graduate in Artificial Intelligence & Machine Learning (2026) with practical experience in full-stack web development.
 
-I enjoy building web applications, designing backend APIs, working with databases and implementing real-time application features.
-
-- 🎓 B.Tech in Artificial Intelligence & Machine Learning — 2026
+- 🎓 B.Tech in Artificial Intelligence & Machine Learning.
 - 💼 Former MERN Stack Developer Intern at Elevance Skill Development Pvt. Ltd.
 - 💻 Hands-on experience with MERN and PERN stack development.
 - 🔌 Experience developing REST APIs and integrating frontend with backend services.
-- ⚡ Worked with real-time communication using Socket.IO and collaborative editing using Yjs.
+- ⚡ Worked with Socket.IO and Yjs for real-time applications.
 - 🗄️ Experience with MongoDB, PostgreSQL, Prisma and Redis.
-- 🚀 Familiar with Docker, testing, debugging and application deployment.
+- 🚀 Familiar with Docker, testing, debugging and deployment.
 
-**Currently interested in:** Frontend Development · Backend Development · Full Stack Development · Software Engineering
+**Interests:** Frontend Development · Backend Development · Full Stack Development · Software Engineering
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Frontend Development
+**Frontend**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux)" alt="Frontend technologies" />
-\</p>
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux)
 
-### Backend Development
+**Backend**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs](https://skillicons.dev/icons?i=nodejs,express,nestjs)" alt="Backend technologies" />   \<img src="[https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge)" alt="REST APIs" />   \<img src="[https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)" alt="JWT" />   \<img src="[https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge\&logo=socket.io\&logoColor=white)" alt="Socket.IO" /> \</p>
+![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs)
 
-### Database & Storage
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io)
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,postgres,redis](https://skillicons.dev/icons?i=mongodb,postgres,redis)" alt="Databases" />
-&#x20; \<img src="[https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge\&logo=prisma\&logoColor=white)" alt="Prisma" />
-\</p>
+**Database & Storage**
 
-### Testing & Tools
+![Database](https://skillicons.dev/icons?i=mongodb,postgres,redis)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma)
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,postman,docker,jest,vercel](https://skillicons.dev/icons?i=git,github,postman,docker,jest,vercel)" alt="Development tools" />   \<img src="[https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white](https://img.shields.io/badge/Render-000000?style=for-the-badge\&logo=render\&logoColor=white)" alt="Render" /> \</p>
+**Tools & Testing**
+
+![Tools](https://skillicons.dev/icons?i=git,github,postman,docker,jest,vercel)
+![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render)
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-## 01. Synapse Workspace
+### 01. Synapse Workspace
 
-### Real-Time Collaborative Document Editor
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Full--Stack-Application-6366F1?style=flat-square](https://img.shields.io/badge/Full--Stack-Application-6366F1?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Real--Time-Collaboration-06B6D4?style=flat-square](https://img.shields.io/badge/Real--Time-Collaboration-06B6D4?style=flat-square)" />
-\</p>
-
-\<!-- PROJECT IMAGE PLACEHOLDER -->
-
-\<!-- Add your screenshot at: assets/images/synapse-workspace.png -->
-
-\<!-- Uncomment the next line after uploading the image -->
-
-\<!-- ![Synapse Workspace]\(./assets/images/synapse-workspace.png) -->
-
-**Overview**
+**Real-Time Collaborative Document Editor**
 
 A full-stack collaborative workspace application that allows users to manage documents and collaborate through real-time editing.
 
 **Key Features**
 
-- Real-time collaborative document editing using Yjs.
+- Real-time collaborative editing using Yjs.
 - Document synchronization between connected users.
 - Workspace and document management.
 - User authentication and authorization.
-- Real-time presence and collaboration features.
-- PostgreSQL database integration using Prisma ORM.
-- Redis integration for application infrastructure.
+- Real-time presence and collaboration.
+- PostgreSQL integration using Prisma ORM.
+- Redis integration.
 
-**Tech Stack**
+**Tech Stack:** `Next.js` `TypeScript` `NestJS` `PostgreSQL` `Prisma` `Redis` `Yjs` `WebSockets`
 
-`Next.js` `React.js` `TypeScript` `NestJS` `PostgreSQL` `Prisma` `Redis` `Yjs` `WebSockets`
-
-**Links**
-
-\<p align="center">   \<a href="[https://github.com/Athulrathor/Synapse---real-time-document-editor-collaborative](https://github.com/Athulrathor/Synapse---real-time-document-editor-collaborative)">     \<img src="[https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://synapse-real-time-document-editor-c.vercel.app](https://synapse-real-time-document-editor-c.vercel.app)">     \<img src="[https://img.shields.io/badge/Live-Demo-6366F1?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Live-Demo-6366F1?style=for-the-badge\&logo=vercel)" alt="Live demo" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github)](https://github.com/Athulrathor/Synapse---real-time-document-editor-collaborative)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-6366F1?style=flat)](https://synapse-real-time-document-editor-c.vercel.app)
 
 ---
 
-## 02. Real-Time Chat Application
+### 02. Real-Time Chat Application
 
-### Messaging with End-to-End Encryption
-
-\<!-- PROJECT IMAGE PLACEHOLDER -->
-
-\<!-- Add your screenshot at: assets/images/chat-application.png -->
-
-\<!-- ![Chat Application]\(./assets/images/chat-application.png) -->
-
-**Overview**
+**Messaging with End-to-End Encryption**
 
 A real-time messaging application that enables users to communicate through instant messaging and real-time updates.
 
@@ -123,27 +103,16 @@ A real-time messaging application that enables users to communicate through inst
 - Message read receipts.
 - End-to-end encrypted messaging.
 
-**Tech Stack**
+**Tech Stack:** `React.js` `JavaScript` `Node.js` `Express.js` `MongoDB` `Socket.IO`
 
-`React.js` `JavaScript` `Node.js` `Express.js` `MongoDB` `Socket.IO`
-
-**Links**
-
-\<p align="center">   \<a href="[https://github.com/Athulrathor/RealTime_chatApp](https://github.com/Athulrathor/RealTime_chatApp)">     \<img src="[https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://chatapp1-chi.vercel.app](https://chatapp1-chi.vercel.app)">     \<img src="[https://img.shields.io/badge/Live-Demo-6366F1?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Live-Demo-6366F1?style=for-the-badge\&logo=vercel)" alt="Live demo" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github)](https://github.com/Athulrathor/RealTime_chatApp)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-6366F1?style=flat)](https://chatapp1-chi.vercel.app)
 
 ---
 
-## 03. Social Media Platform
+### 03. Social Media Platform
 
-### Full-Stack Twitter Clone
-
-\<!-- PROJECT IMAGE PLACEHOLDER -->
-
-\<!-- Add your screenshot at: assets/images/social-media.png -->
-
-\<!-- ![Social Media Platform]\(./assets/images/social-media.png) -->
-
-**Overview**
+**Full-Stack Twitter Clone**
 
 A full-stack social media application that allows users to connect, share content and interact with other users.
 
@@ -157,70 +126,38 @@ A full-stack social media application that allows users to connect, share conten
 - Real-time chat and notifications.
 - Search functionality and admin features.
 
-**Tech Stack**
+**Tech Stack:** `Next.js` `React.js` `TypeScript` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Socket.IO` `Cloudinary` `Multer` `Tailwind CSS`
 
-`Next.js` `React.js` `TypeScript` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Socket.IO` `Cloudinary` `Multer` `Tailwind CSS`
-
-**Links**
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Athulrathor/Twitter-Clone](https://github.com/Athulrathor/Twitter-Clone)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge\&logo=github)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<a href="[https://twitter-clone-five-mu-80.vercel.app](https://twitter-clone-five-mu-80.vercel.app)">
-&#x20;   \<img src="[https://img.shields.io/badge/Live-Demo-6366F1?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Live-Demo-6366F1?style=for-the-badge\&logo=vercel)" alt="Live demo" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github)](https://github.com/Athulrathor/Twitter-Clone)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-6366F1?style=flat)](https://twitter-clone-five-mu-80.vercel.app)
 
 ---
 
-## 04. Accredian
+### 04. Accredian
 
-### Website Redesign
-
-\<!-- PROJECT IMAGE PLACEHOLDER -->
-
-\<!-- Add your screenshot at: assets/images/accredian-redesign.png -->
-
-\<!-- ![Accredian Website Redesign]\(./assets/images/accredian-redesign.png) -->
-
-**Overview**
+**Website Redesign**
 
 Redesigned and developed the Accredian website frontend with a focus on a clean, professional and responsive user interface.
 
 **Key Features**
 
 - Redesigned website layouts and UI components.
-- Developed responsive frontend interfaces.
-- Used reusable components for maintainable code.
-- Implemented modern styling and consistent UI patterns.
-- Used TypeScript for type-safe development.
+- Responsive frontend interfaces.
+- Reusable components.
+- Modern styling and consistent UI patterns.
+- TypeScript for type-safe development.
 
-**Tech Stack**
+**Tech Stack:** `Next.js` `React.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `Radix UI`
 
-`Next.js` `React.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `Radix UI`
-
-**Repository**
-
-\<a href="[https://github.com/Athulrathor/accredian_client](https://github.com/Athulrathor/accredian_client)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge\&logo=github)" alt="GitHub" />
-\</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github)](https://github.com/Athulrathor/accredian_client)
 
 ---
 
-## 05. Video Sharing Backend API
+### 05. Video Sharing Backend API
 
-### REST API for a Video Sharing Platform
+**REST API for a Video Sharing Platform**
 
-\<!-- PROJECT IMAGE PLACEHOLDER -->
-
-\<!-- Add your architecture screenshot at: assets/images/video-api.png -->
-
-\<!-- ![Video Sharing API]\(./assets/images/video-api.png) -->
-
-**Overview**
-
-A backend REST API implementing common video-sharing platform functionality, including video management, playlists and user interactions.
+A backend REST API implementing video management, playlists and user interactions.
 
 **Key Features**
 
@@ -232,15 +169,9 @@ A backend REST API implementing common video-sharing platform functionality, inc
 - JWT authentication and authorization.
 - Media uploads using Cloudinary and Multer.
 
-**Tech Stack**
+**Tech Stack:** `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Cloudinary` `Multer` `REST APIs`
 
-`Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Cloudinary` `Multer` `REST APIs`
-
-**Repository**
-
-\<a href="[https://github.com/Athulrathor/videoAPP](https://github.com/Athulrathor/videoAPP)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge\&logo=github)" alt="GitHub" />
-\</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github)](https://github.com/Athulrathor/videoAPP)
 
 ---
 
@@ -271,28 +202,22 @@ Graduated: June 2026
 
 ## 📚 Currently Learning
 
-| Area                         | Focus                                             |
-| ---------------------------- | ------------------------------------------------- |
-| Data Structures & Algorithms | Problem solving and coding patterns               |
-| Backend Engineering          | NestJS, Redis and PostgreSQL                      |
-| System Design                | Scalability, caching and application architecture |
-| DevOps                       | Docker, deployment and CI/CD                      |
-| Software Engineering         | Clean code, testing and maintainability           |
+| Area | Focus |
+|---|---|
+| Data Structures & Algorithms | Problem solving and coding patterns |
+| Backend Engineering | NestJS, Redis and PostgreSQL |
+| System Design | Scalability, caching and architecture |
+| DevOps | Docker, deployment and CI/CD |
+| Software Engineering | Clean code, testing and maintainability |
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Athulrathor&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Athulrathor\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Athulrathor&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Athulrathor\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages" />
-\</p>
-
----
-
-## 🐍 Contribution Activity
-
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/Athulrathor/Athulrathor/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Athulrathor/Athulrathor/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Athulrathor&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Athulrathor&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
 ---
 
@@ -314,10 +239,12 @@ I'm actively looking for entry-level opportunities where I can:
 
 ## 🤝 Let's Connect
 
-\<p align="center">   \<a href="[https://linkedin.com/in/athulrathor/](https://linkedin.com/in/athulrathor/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="mailto\:atulrealme2\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)" alt="Email" />   \</a>   \<a href="[https://github.com/Athulrathor](https://github.com/Athulrathor)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/athulrathor/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:atulrealme2@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Athulrathor)
 
-\<p align="center">   \<strong>Building. Learning. Improving. One commit at a time.\</strong> \</p>
+<p align="center">
+  <strong>Building. Learning. Improving. One commit at a time.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6366F1,50:8B5CF6,100:06B6D4\&height=100\&section=footer)" width="100%" alt="Footer" />
-\</p>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=100&section=footer)
